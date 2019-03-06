@@ -1,6 +1,7 @@
 TO DO list:
 
-- [ ] Raise signal from control thread, check everything is fine.
+- [x] Raise signal from control thread, check everything is fine.
+- [ ] Raise signal from control thread, check everything is fine IRL.
 - [ ] Define joint limits - decoupled.
 - [ ] Define joint limits - 3d workspace.
 - [ ] Refactoring.
